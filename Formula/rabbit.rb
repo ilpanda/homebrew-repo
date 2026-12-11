@@ -3,9 +3,9 @@
 # PLEASE REMOVE ALL GENERATED COMMENTS BEFORE SUBMITTING YOUR PULL REQUEST!
 class Rabbit < Formula
   homepage "https://github.com/ilpanda/rabbit"
-  url "https://github.com/ilpanda/rabbit/releases/download/1.23.0/rabbit.zip"
-  version "1.23.0"
-  sha256 "f6179a6b7f4add4be526a983dcc7ddbd22ea499498fe5f1de712b02e1d0006e8"
+  url "https://github.com/ilpanda/rabbit/releases/download/1.24.1/rabbit.zip"
+  version "1.24.1"
+  sha256 "8b88ea64554cd63ee6b162d8578e16e17418b8996da1058337b1db4aea9b77a4"
 
   depends_on "openjdk"
 
